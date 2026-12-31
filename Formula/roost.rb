@@ -1,8 +1,8 @@
 class Roost < Formula
   desc "IRC-based multi-agent coordination for Claude Code"
   homepage "https://github.com/AvesAlight/roost"
-  url "https://github.com/AvesAlight/roost/archive/refs/tags/v0.9.13.tar.gz"
-  sha256 "a3becaf8e4d0a0ea88105db1b7fc3242bf6190a2aa9d3abbd10fa54ac930f537"
+  url "https://github.com/AvesAlight/roost/archive/refs/tags/v0.9.14.tar.gz"
+  sha256 "5d029e57c6181fabebfdb5b1749b14486989ebfcc18e071356fd88a0c5e0cd36"
   license "Apache-2.0"
   head "https://github.com/AvesAlight/roost.git", branch: "main"
 
